@@ -1,0 +1,61 @@
+Plant_ID,Plant_Name,Plant_Code,Mfg_License_No,GMP_Certification,License_Validity,Audit_Status,Type_of_Plant,Inside_Plant_Classification,Temperature_Mapping,Production_Capacity,Stock_Capacity,Plant_Head,QA_Head
+PLT-01,Aurangabad Manufacturing Plant,AUR-03,MFG-LIC-MH-2017,,2029-01-20,Under Review,Manufacturing,Approved Zone - Block B,,66838,32405,A. Nair,P. Verma
+PLT-02,Sikkim Manufacturing Plant,SKM-09,MFG-LIC-SK-2021,GMP-CERT-4657,2030-04-10,Pass,R&D,Approved Zone - Block A,20-25C (validated),82963,13727,M. Reddy,D. Menon
+PLT-03,Vizag Manufacturing Plant,VIZ-09,MFG-LIC-AP-2019,GMP-CERT-3961,2030-03-17,Fail,API,Quarantine Zone,15-25C (validated),17812,45567,P. Verma,N. Rao
+PLT-04,Pithampur Manufacturing Plant,PIT-09,MFG-LIC-MP-2019,GMP-CERT-8424,2028-05-25,Pass,API,,Below 25C (validated),55020,34414,M. Reddy,A. Deshmukh
+PLT-05,Sikkim Manufacturing Plant,SKM-02,MFG-LIC-SK-2018,GMP-CERT-3490,2029-05-15,Pass,Manufacturing,Quarantine Zone,15-30C (validated),54580,27949,A. Deshmukh,N. Rao
+PLT-06,Jammu Manufacturing Plant,JMU-08,MFG-LIC-JK-2017,GMP-CERT-8767,2027-05-16,Pass,Formulation,Approved Zone - Block D,15-30C (validated),60566,48820,K. Joshi,R. Sharma
+PLT-07,Indore Manufacturing Plant,IND-06,MFG-LIC-MP-2017,GMP-CERT-4575,2027-09-24,Fail,API,Restricted Zone,,68875,31322,V. Singh,M. Reddy
+PLT-08,Vizag Manufacturing Plant,VIZ-07,MFG-LIC-AP-2019,GMP-CERT-6878,2029-02-20,Pass,API,,2-8C (validated),11581,36782,J. Fernandes,A. Deshmukh
+PLT-09,Vizag Manufacturing Plant,VIZ-05,MFG-LIC-AP-2018,GMP-CERT-7049,2028-10-16,Pass,R&D,Approved Zone - Block D,20-25C (validated),69853,49602,R. Kapoor,V. Singh
+PLT-10,Goa Manufacturing Plant,GOA-07,MFG-LIC-GA-2017,GMP-CERT-7560,2027-05-20,Pass,Packaging,Approved Zone - Block C,20-25C (validated),10030,42144,S. Iyer,V. Singh
+PLT-11,Sikkim Manufacturing Plant,SKM-06,MFG-LIC-SK-2017,GMP-CERT-7164,2028-06-02,Pass,R&D,Approved Zone - Block A,Below 25C (validated),71078,36483,N. Rao,M. Reddy
+PLT-12,Sikkim Manufacturing Plant,SKM-03,MFG-LIC-SK-2019,GMP-CERT-8841,2027-11-29,Under Review,Manufacturing,Quarantine Zone,15-25C (validated),13544,39610,M. Reddy,S. Bhatt
+PLT-13,Sikkim Manufacturing Plant,SKM-05,MFG-LIC-SK-2018,GMP-CERT-4650,2031-05-17,Under Review,Formulation,Quarantine Zone,2-8C (validated),41377,31259,T. Krishnan,R. Kapoor
+PLT-14,Ankleshwar Manufacturing Plant,ANK-04,MFG-LIC-GJ-2019,GMP-CERT-1457,2029-08-27,Pass,API,Approved Zone - Block C,15-30C (validated),57793,10278,P. Verma,A. Nair
+PLT-15,Ankleshwar Manufacturing Plant,ANK-08,MFG-LIC-GJ-2018,GMP-CERT-1031,2030-09-01,Pass,Manufacturing,Approved Zone - Block A,2-8C (validated),72656,16699,D. Menon,R. Kapoor
+PLT-16,Pithampur Manufacturing Plant,PIT-06,MFG-LIC-MP-2022,GMP-CERT-7576,2027-06-25,Fail,API,Approved Zone - Block B,,87438,35497,R. Kapoor,S. Bhatt
+PLT-17,Vizag Manufacturing Plant,VIZ-08,MFG-LIC-AP-2019,GMP-CERT-9983,2027-02-01,Fail,Manufacturing,Approved Zone - Block B,2-8C (validated),37661,6834,M. Reddy,P. Verma
+PLT-18,Hyderabad Manufacturing Plant,HYD-09,MFG-LIC-TS-2021,GMP-CERT-9918,2027-09-28,Pass,Formulation,Approved Zone - Block D,15-25C (validated),65132,37876,S. Iyer,V. Singh
+PLT-19,Vizag Manufacturing Plant,VIZ-09,MFG-LIC-AP-2020,GMP-CERT-1064,2027-11-05,Pass,API,Approved Zone - Block D,20-25C (validated),52727,49717,V. Singh,V. Singh
+PLT-20,Dahej Manufacturing Plant,DAH-08,MFG-LIC-GJ-2017,GMP-CERT-1930,2028-07-23,Pass,Manufacturing,Quarantine Zone,,18305,34048,K. Joshi,A. Deshmukh
+PLT-21,Dahej Manufacturing Plant,DAH-09,MFG-LIC-GJ-2019,GMP-CERT-9737,2029-11-07,Pass,R&D,Approved Zone - Block C,2-8C (validated),68658,13987,D. Menon,A. Nair
+PLT-22,Goa Manufacturing Plant,GOA-08,MFG-LIC-GA-2022,GMP-CERT-2198,2028-09-14,Pass,API,Approved Zone - Block D,2-8C (validated),43175,13995,N. Rao,P. Verma
+PLT-23,Paonta Sahib Manufacturing Plant,PAO-02,MFG-LIC-HP-2020,GMP-CERT-4665,2029-06-04,Under Review,Packaging,Approved Zone - Block B,20-25C (validated),57966,6276,K. Joshi,V. Singh
+PLT-24,Indore Manufacturing Plant,IND-08,MFG-LIC-MP-2020,GMP-CERT-5840,2027-05-14,Pass,API,Approved Zone - Block A,,45641,7594,L. Gupta,R. Kapoor
+PLT-25,Vizag Manufacturing Plant,VIZ-05,MFG-LIC-AP-2020,GMP-CERT-5237,2030-01-05,Under Review,R&D,Approved Zone - Block C,,17540,17015,D. Menon,L. Gupta
+PLT-26,Sikkim Manufacturing Plant,SKM-05,MFG-LIC-SK-2022,GMP-CERT-5268,2028-04-02,Pass,Formulation,Restricted Zone,,82491,32378,L. Gupta,L. Gupta
+PLT-27,Hyderabad Manufacturing Plant,HYD-03,,GMP-CERT-2793,2028-06-22,Pass,API,Approved Zone - Block C,15-25C (validated),36983,24002,N. Rao,V. Singh
+PLT-28,Pithampur Manufacturing Plant,PIT-03,MFG-LIC-MP-2017,GMP-CERT-1605,,Fail,R&D,Approved Zone - Block B,2-8C (validated),68596,11965,S. Bhatt,J. Fernandes
+PLT-29,Pithampur Manufacturing Plant,PIT-07,MFG-LIC-MP-2021,GMP-CERT-7440,2028-09-24,Fail,API,Approved Zone - Block C,2-8C (validated),63044,27777,R. Sharma,J. Fernandes
+PLT-30,Vizag Manufacturing Plant,VIZ-01,MFG-LIC-AP-2022,GMP-CERT-8057,2027-06-25,Fail,Packaging,Approved Zone - Block D,15-25C (validated),41747,24205,R. Sharma,N. Rao
+PLT-31,Vizag Manufacturing Plant,VIZ-03,MFG-LIC-AP-2017,GMP-CERT-6389,2030-01-27,Pass,API,,2-8C (validated),56738,16990,R. Sharma,K. Joshi
+PLT-32,Goa Manufacturing Plant,GOA-02,MFG-LIC-GA-2021,GMP-CERT-5066,2027-01-13,Pass,Formulation,Approved Zone - Block B,20-25C (validated),61639,6474,M. Reddy,M. Reddy
+PLT-33,Pithampur Manufacturing Plant,PIT-04,MFG-LIC-MP-2021,GMP-CERT-3543,2031-01-08,Under Review,Packaging,Approved Zone - Block D,2-8C (validated),47247,45547,S. Bhatt,S. Iyer
+PLT-34,Baddi Manufacturing Plant,BAD-09,MFG-LIC-HP-2022,GMP-CERT-9282,2029-12-10,Under Review,R&D,Approved Zone - Block A,15-25C (validated),99508,47132,P. Verma,A. Nair
+PLT-35,Baddi Manufacturing Plant,BAD-01,MFG-LIC-HP-2019,GMP-CERT-7170,2030-02-19,Pass,Manufacturing,Approved Zone - Block D,15-30C (validated),10434,34946,R. Kapoor,A. Nair
+PLT-36,Paonta Sahib Manufacturing Plant,PAO-09,MFG-LIC-HP-2017,GMP-CERT-2082,2029-08-30,Pass,Manufacturing,Approved Zone - Block B,2-8C (validated),40243,47593,N. Rao,N. Rao
+PLT-37,Goa Manufacturing Plant,GOA-02,MFG-LIC-GA-2022,GMP-CERT-1765,2030-08-11,Pass,Manufacturing,Approved Zone - Block C,15-30C (validated),91415,42208,S. Iyer,R. Sharma
+PLT-38,Indore Manufacturing Plant,IND-01,MFG-LIC-MP-2022,GMP-CERT-4566,2028-08-20,Fail,R&D,Restricted Zone,20-25C (validated),81968,18058,M. Reddy,A. Nair
+PLT-39,Indore Manufacturing Plant,IND-01,MFG-LIC-MP-2017,GMP-CERT-8363,2029-03-05,Pass,API,,,78690,22157,K. Joshi,S. Iyer
+PLT-40,Jammu Manufacturing Plant,JMU-09,MFG-LIC-JK-2017,GMP-CERT-4790,2029-09-24,Pending,Manufacturing,Restricted Zone,Below 25C (validated),49577,14221,D. Menon,K. Joshi
+PLT-41,Goa Manufacturing Plant,GOA-06,MFG-LIC-GA-2019,,2029-03-28,Pass,API,Approved Zone - Block D,15-30C (validated),18516,30749,D. Menon,J. Fernandes
+PLT-42,Jammu Manufacturing Plant,JMU-02,MFG-LIC-JK-2020,GMP-CERT-1790,2027-04-18,Fail,Formulation,Approved Zone - Block B,15-30C (validated),67178,38486,K. Joshi,P. Verma
+PLT-43,Aurangabad Manufacturing Plant,AUR-07,MFG-LIC-MH-2022,GMP-CERT-9998,2027-06-17,Pass,Packaging,Approved Zone - Block B,15-30C (validated),73645,8209,L. Gupta,L. Gupta
+PLT-44,Dahej Manufacturing Plant,DAH-03,MFG-LIC-GJ-2020,GMP-CERT-5878,2031-02-23,Fail,Formulation,Approved Zone - Block B,15-25C (validated),97670,30845,A. Nair,S. Iyer
+PLT-45,Pithampur Manufacturing Plant,PIT-03,MFG-LIC-MP-2021,GMP-CERT-9144,2029-07-18,Pass,Packaging,Quarantine Zone,20-25C (validated),32897,27410,V. Singh,A. Nair
+PLT-46,Aurangabad Manufacturing Plant,AUR-04,MFG-LIC-MH-2021,GMP-CERT-1329,2029-04-27,Pending,Packaging,Approved Zone - Block B,15-30C (validated),18134,37646,M. Reddy,A. Deshmukh
+PLT-47,Aurangabad Manufacturing Plant,AUR-03,MFG-LIC-MH-2021,GMP-CERT-4538,2028-05-25,Pending,Packaging,Restricted Zone,20-25C (validated),26678,7113,D. Menon,T. Krishnan
+PLT-48,Indore Manufacturing Plant,IND-08,,GMP-CERT-9648,2029-07-10,Pass,Manufacturing,Approved Zone - Block B,20-25C (validated),94849,34971,A. Nair,V. Singh
+PLT-49,Baddi Manufacturing Plant,BAD-01,MFG-LIC-HP-2018,GMP-CERT-1615,2028-09-16,Pass,Formulation,Restricted Zone,20-25C (validated),23034,9610,M. Reddy,V. Singh
+PLT-50,Jammu Manufacturing Plant,JMU-04,MFG-LIC-JK-2018,GMP-CERT-1018,,Pass,Packaging,Approved Zone - Block C,2-8C (validated),72299,39490,P. Verma,V. Singh
+PLT-51,Ankleshwar Manufacturing Plant,ANK-01,MFG-LIC-GJ-2022,GMP-CERT-1906,,Pending,Packaging,,Below 25C (validated),58525,19862,N. Rao,R. Sharma
+PLT-52,Paonta Sahib Manufacturing Plant,PAO-06,MFG-LIC-HP-2019,GMP-CERT-4245,,Pass,R&D,,2-8C (validated),50857,17709,P. Verma,N. Rao
+PLT-53,Ankleshwar Manufacturing Plant,ANK-05,MFG-LIC-GJ-2019,GMP-CERT-9122,2028-04-04,Pending,Packaging,Approved Zone - Block A,2-8C (validated),61571,8562,P. Verma,R. Sharma
+PLT-54,Jammu Manufacturing Plant,JMU-03,MFG-LIC-JK-2022,,2030-12-31,Pass,Manufacturing,Approved Zone - Block B,2-8C (validated),95520,39393,T. Krishnan,N. Rao
+PLT-55,Baddi Manufacturing Plant,BAD-05,MFG-LIC-HP-2020,GMP-CERT-6434,2027-08-14,Pass,Manufacturing,Approved Zone - Block C,20-25C (validated),83548,18592,D. Menon,K. Joshi
+PLT-56,Hyderabad Manufacturing Plant,HYD-07,MFG-LIC-TS-2022,GMP-CERT-7106,2029-07-05,Pass,Formulation,Restricted Zone,,63844,21253,R. Kapoor,S. Bhatt
+PLT-57,Goa Manufacturing Plant,GOA-01,MFG-LIC-GA-2020,,2028-06-12,Pass,Manufacturing,Approved Zone - Block C,15-30C (validated),90868,7856,M. Reddy,T. Krishnan
+PLT-58,Paonta Sahib Manufacturing Plant,PAO-06,MFG-LIC-HP-2019,,2030-07-24,Pass,Manufacturing,Approved Zone - Block A,Below 25C (validated),60661,21452,L. Gupta,D. Menon
+PLT-59,Indore Manufacturing Plant,IND-03,MFG-LIC-MP-2018,,2028-09-15,Fail,API,Approved Zone - Block C,Below 25C (validated),57429,44040,A. Nair,V. Singh
+PLT-60,Ankleshwar Manufacturing Plant,ANK-07,MFG-LIC-GJ-2018,GMP-CERT-1554,2030-01-22,Pass,API,Approved Zone - Block A,15-30C (validated),91867,10510,P. Verma,A. Nair

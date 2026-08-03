@@ -1,0 +1,19 @@
+streamlit
+pandas
+pdfplumber
+python-docx
+fuzzywuzzy
+python-Levenshtein
+plotly
+
+# to run: python -m uvicorn main:app --reload
+# Run the frontend: npm run dev
+# new terminal: act as the "Mail Server"
+#frontend dependency
+npm install axios lucide-react recharts tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+npm install axios lucide-react
+
+# for gis:
+npm install @react-google-maps/api
